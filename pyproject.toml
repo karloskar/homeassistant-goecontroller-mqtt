@@ -14,7 +14,7 @@ dependencies = []
 dev = [
     "pytest==9.0.3",
     "pytest-cov==7.1.0",
-    "pytest-homeassistant-custom-component==0.13.364",
+    "pytest-homeassistant-custom-component==0.13.375",
     "aiohttp-cors<1.0.0,>=0.7.0",
 ]
 

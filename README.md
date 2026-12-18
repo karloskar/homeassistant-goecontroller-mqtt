@@ -8,7 +8,7 @@ If it wouldn't have been for [**@syssi**](https://github.com/syssi) and his [go-
 
 ## Installation
 
-Use HACS to install this custom component.
+On Home Assistant 2026.11 or newer, install this custom component from the Marketplace (Settings → Marketplace). On older versions, use HACS.
 
 ## Configuration
 
